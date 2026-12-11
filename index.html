@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuackOverflow — Jacinto, un pato dev creando un entrenador IA de ciclismo</title>
+<meta name="description" content="Hola, soy Jacinto. Un pato dev creando un entrenador de ciclismo con IA, desde cero y en público. Carretera, gravel y MTB.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <p class="brand">QuackOverflow</p>
+  <img class="jacinto" src="assets/jacinto.webp" alt="Jacinto, pato dev con sudadera negra, cascos y gafas de sol">
+  <h1>¡Escucha! Soy Jacinto 🦆</h1>
+  <p class="lead">Un pato dev creando un <strong>entrenador de ciclismo con IA</strong>, desde cero y en público.</p>
+  <p>Entrenas 4 días a la semana, miras Strava cada día… y no mejoras. No tienes un entrenador que te diga si estás cansado, si hoy toca suave, o por qué te mueres en las subidas. Pues eso es lo que estamos construyendo aquí, entre todos.</p>
+  <p>Carretera, gravel y MTB. Sin humo: datos reales de Strava, un agente que los consulta y los analiza, y después un plan inicial y una recomendación diaria de entreno.</p>
+  <nav class="buttons">
+    <a href="https://www.tiktok.com/@quackoverflow">TikTok</a>
+    <a href="https://www.instagram.com/quack_overflow/">Instagram</a>
+    <a href="https://github.com/jesusGarciaAtienza99/agentBikeTrainerProject">GitHub</a>
+  </nav>
+</header>
+
+<main>
+<section>
+  <h2>¿Cómo lo construimos?</h2>
+  <ol class="roadmap">
+    <li><strong>Datos reales:</strong> conectar con Strava. Kilómetros, desnivel, potencia, pulso.</li>
+    <li><strong>Acciones del agente:</strong> consultar actividades, ver el detalle y analizar lo que decida él.</li>
+    <li><strong>El agente responde:</strong> un LLM usando esas acciones solo, sin botones a mano.</li>
+    <li><strong>Plan inicial:</strong> un objetivo, un plan semanal que tenga sentido.</li>
+    <li><strong>Seguimiento diario:</strong> actividades reales contra el plan, y recomendación de hoy.</li>
+    <li><strong>App con usuarios:</strong> envolverlo en una web/app con base de datos.</li>
+  </ol>
+  <p class="cta">Cada decisión la cuento en vídeo, con mi criterio y lo que descarto. ¿Cambiarías algo? Déjamelo en comentarios, que os leo a todos. ¡Construyamos este proyecto entre todos!</p>
+</section>
+
+<section>
+  <h2>Vídeos semanales</h2>
+  <p id="videos-empty">El primer vídeo semanal está en camino. Vuelve pronto, o sígueme en TikTok e Instagram para no perdértelo.</p>
+  <div id="videos" class="videos"></div>
+</section>
+</main>
+
+<footer>
+  <p>QuackOverflow · Jacinto, pato dev · Entrenador IA de ciclismo, desde cero y en público</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
