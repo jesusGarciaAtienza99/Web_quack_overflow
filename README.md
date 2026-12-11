@@ -10,7 +10,7 @@ Sin servidor, sin base de datos y sin alojar vídeos. Los vídeos semanales se e
 - `styles.css` — estilos, fondo azul oscuro `#0f172a`, amarillo QuackOverflow
 - `app.js` — lee `videos.json` y genera las tarjetas de vídeos semanales
 - `videos.json` — datos de los vídeos semanales
-- `assets/jacinto.webp` — imagen de Jacinto dev
+- La imagen de Jacinto dev va incrustada en `index.html` como data URI, para que la web sea un solo despliegue sin binarios sueltos.
 
 ## Añadir un vídeo semanal
 
